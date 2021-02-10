@@ -1,0 +1,2 @@
+# All entities that can be saved in a address book, a contact list, and even a catalogue is a Conexer
+you can think of this entity as a generic unit of information that can be relationed to any other simple entities and then from that relationship you could make abstractions, this means, that you could select all the conexers from the area of `flowers delivery` so in that term you can get a list of all the possible clients of a person that sells flower packaging
