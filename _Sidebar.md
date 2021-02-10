@@ -1,0 +1,2 @@
+# About the Subjects
+All the subjects are a way to query the information from a specific topic or business area, this means that we can query the platform from a list of ordered topics where each topic can hold information on who sells or who creates some specific thing or article, this is useful to get a possible list of related conexers
